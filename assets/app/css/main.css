@@ -13007,9 +13007,9 @@ only screen and (min-width: 576px) and (max-width: 767px),
   /* Places video behind the content */
 }
 
-.controls {
+/* .controls {
   background-color: white;
-}
+} */
 
 .album-titles-actions {
   display: flex;
@@ -13031,7 +13031,8 @@ only screen and (min-width: 576px) and (max-width: 767px),
   display: flex;
   align-items: center;
   gap: 10px;
-  background: #f3f3f3;
+  /* background: #f3f3f3; */
+  border: solid 1px white;
   padding: 10px;
   border-radius: 12px;
   width: 100%;
@@ -13113,9 +13114,34 @@ input[type="range"] {
 .volume-button:hover {
   transform: scale(1.1);
 }
+.volume-button svg {
+  fill: #ffb813
+}
 
 .pause_play{
   display: flex;
   justify-content: space-between;
   /* margin-right: 2rem; */
+}
+
+/* .ms-tm-area .ms-tm-border {
+  color: white;
+} */
+
+.artist-name{
+  color: whitesmoke;
+}
+
+.track-name{
+  color:white
+}
+
+.album-name{
+  color: white;
+}
+#big-play svg{
+  fill: #ffb813
+}
+#big-play:hover svg{
+  fill: #ff608f
 }
