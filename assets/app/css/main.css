@@ -12927,6 +12927,7 @@ only screen and (min-width: 576px) and (max-width: 767px),
   display: flex;
   gap: 10px 15px;
   margin-bottom: 15px;
+  justify-content: center;
 }
 
 .ms-footer2-contact ul li a::after {
@@ -13144,4 +13145,9 @@ input[type="range"] {
 }
 #big-play:hover svg{
   fill: #ff608f
+}
+
+#seek{
+  fill: white;
+  color: green;
 }
